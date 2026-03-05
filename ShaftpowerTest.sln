@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34701.34
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShaftpowerTest", "ShaftpowerTest\ShaftpowerTest.csproj", "{A6215DFB-64B5-47F9-98A6-ADD9982CAED5}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "ShaftpowerTest Installer", "ShaftpowerTest Installer\ShaftpowerTest Installer.vdproj", "{C4AEDDB3-40ED-42F2-BD40-8647DD3112FB}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NModbus", "..\NModbus-master\NModbus\NModbus.csproj", "{E283CFF5-CB8B-4798-B7D4-6C6E7AE4351B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArtanComponent", "..\Sfi-Skolan\Programming\C#\Undemy\Curso para ser progamador .Net\ArtanComponent\ArtanComponent\ArtanComponent.csproj", "{82308402-D1CC-40B5-BBC9-704707F68828}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A6215DFB-64B5-47F9-98A6-ADD9982CAED5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6215DFB-64B5-47F9-98A6-ADD9982CAED5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6215DFB-64B5-47F9-98A6-ADD9982CAED5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6215DFB-64B5-47F9-98A6-ADD9982CAED5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C4AEDDB3-40ED-42F2-BD40-8647DD3112FB}.Debug|Any CPU.ActiveCfg = Debug
+		{C4AEDDB3-40ED-42F2-BD40-8647DD3112FB}.Release|Any CPU.ActiveCfg = Release
+		{E283CFF5-CB8B-4798-B7D4-6C6E7AE4351B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E283CFF5-CB8B-4798-B7D4-6C6E7AE4351B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E283CFF5-CB8B-4798-B7D4-6C6E7AE4351B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E283CFF5-CB8B-4798-B7D4-6C6E7AE4351B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{82308402-D1CC-40B5-BBC9-704707F68828}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{82308402-D1CC-40B5-BBC9-704707F68828}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{82308402-D1CC-40B5-BBC9-704707F68828}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{82308402-D1CC-40B5-BBC9-704707F68828}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {68AB2A00-CD0D-469B-8A7F-0D7D98379C11}
+	EndGlobalSection
+EndGlobal

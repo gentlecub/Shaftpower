@@ -1,0 +1,83 @@
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vsidx
+*.dtbcache.v2
+*.futdcache.v2
+
+# Build cache
+*.VisualState.xml
+*_i.c
+*_p.c
+*_h.h
+*.ilk
+*.meta
+*.obj
+*.pch
+*.pdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*.log
+*.vspscc
+*.vssscc
+.builds
+
+# NuGet packages
+packages/
+*.nupkg
+**/packages/*
+!**/packages/build/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Windows files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Subversion (legacy)
+.svn/
+
+# Upgrade logs
+UpgradeLog*.htm
+UpgradeLog*.XML
+
+# Misc
+*.cache
+*.dll
+*.exe
+*.pdb
+
+# Keep specific DLLs if needed (uncomment if required)
+# !**/PCANBasic.dll
+
+# Installer output
+ShaftpowerTest Installer/
+
+# Excel files (bug lists, etc.)
+*.xlsx
+
+# PCAN DLLs folder
+PCAN Dlls/
+PCAN Includes/

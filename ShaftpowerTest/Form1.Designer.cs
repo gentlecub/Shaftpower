@@ -32,12 +32,12 @@ namespace ShaftpowerTest
         {
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle7 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle9 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle8 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle10 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle12 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle11 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
             this.toolStrip1 = new System.Windows.Forms.ToolStrip();
             this.toolStripButton3 = new System.Windows.Forms.ToolStripButton();
             this.toolStripButton1 = new System.Windows.Forms.ToolStripButton();
@@ -74,6 +74,8 @@ namespace ShaftpowerTest
             this.label9 = new System.Windows.Forms.Label();
             this.checkBox1 = new System.Windows.Forms.CheckBox();
             this.tabPageShaft = new System.Windows.Forms.TabPage();
+            this.textBoxEEXITestBox = new System.Windows.Forms.TextBox();
+            this.textBox1 = new System.Windows.Forms.TextBox();
             this.textBox2 = new System.Windows.Forms.TextBox();
             this.dataGridViewShaft = new System.Windows.Forms.DataGridView();
             this.dataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -82,8 +84,6 @@ namespace ShaftpowerTest
             this.dataGridViewTextBoxColumn4 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dataGridViewTextBoxColumn5 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.groupBox3 = new System.Windows.Forms.GroupBox();
-            this.textBox1 = new System.Windows.Forms.TextBox();
-            this.textBoxEEXITestBox = new System.Windows.Forms.TextBox();
             this.checkBoxEEXISim = new System.Windows.Forms.CheckBox();
             this.checkBoxFaultyMsg = new System.Windows.Forms.CheckBox();
             this.checkBoxClockwise = new System.Windows.Forms.CheckBox();
@@ -122,9 +122,6 @@ namespace ShaftpowerTest
             this.comboBoxComPortsNMEA = new System.Windows.Forms.ComboBox();
             this.tabPageTCFI = new System.Windows.Forms.TabPage();
             this.checkBoxTCFIenabled = new System.Windows.Forms.CheckBox();
-            this.zoomTrackBarControl3 = new DevExpress.XtraEditors.ZoomTrackBarControl();
-            this.zoomTrackBarControl2 = new DevExpress.XtraEditors.ZoomTrackBarControl();
-            this.zoomTrackBarControl1 = new DevExpress.XtraEditors.ZoomTrackBarControl();
             this.label1 = new System.Windows.Forms.Label();
             this.textBoxNrOfTcfi = new System.Windows.Forms.TextBox();
             this.dataGridViewTcfiList = new System.Windows.Forms.DataGridView();
@@ -133,7 +130,46 @@ namespace ShaftpowerTest
             this.Column1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.ColumnFrequenzOut = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.ColumnTempOut = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.zoomTrackBarControl3 = new DevExpress.XtraEditors.ZoomTrackBarControl();
+            this.zoomTrackBarControl2 = new DevExpress.XtraEditors.ZoomTrackBarControl();
+            this.zoomTrackBarControl1 = new DevExpress.XtraEditors.ZoomTrackBarControl();
             this.Modbus = new System.Windows.Forms.TabControl();
+            this.tabPageWago = new System.Windows.Forms.TabPage();
+            this.groupBoxWago = new System.Windows.Forms.GroupBox();
+            this.comboBox1 = new System.Windows.Forms.ComboBox();
+            this.groupBoxModuleEnabled = new System.Windows.Forms.GroupBox();
+            this.checkBoxDigitalModuleEnabled = new System.Windows.Forms.CheckBox();
+            this.checkBoxAnalogModuleEnabled = new System.Windows.Forms.CheckBox();
+            this.btn_Start = new System.Windows.Forms.Button();
+            this.groupBoxTypeConnection = new System.Windows.Forms.GroupBox();
+            this.radioButtonWago = new System.Windows.Forms.RadioButton();
+            this.radioButtonBeijer = new System.Windows.Forms.RadioButton();
+            this.groupBoxAnalogOutputs = new System.Windows.Forms.GroupBox();
+            this.labelAvgNumber = new System.Windows.Forms.Label();
+            this.labelTorquNumber = new System.Windows.Forms.Label();
+            this.labelRpmNumber = new System.Windows.Forms.Label();
+            this.labelPowerNumber = new System.Windows.Forms.Label();
+            this.label15 = new System.Windows.Forms.Label();
+            this.labelAnalogAvg = new System.Windows.Forms.Label();
+            this.labelAnalogTorque = new System.Windows.Forms.Label();
+            this.labelAnalogRpm = new System.Windows.Forms.Label();
+            this.labelAnalogPower = new System.Windows.Forms.Label();
+            this.label14 = new System.Windows.Forms.Label();
+            this.groupBoxDigitalOut = new System.Windows.Forms.GroupBox();
+            this.artanPanelError = new ArtanComponent.ArtanPanel();
+            this.artanPanelAlarm = new ArtanComponent.ArtanPanel();
+            this.artanPanelWarning = new ArtanComponent.ArtanPanel();
+            this.artanPanel4 = new ArtanComponent.ArtanPanel();
+            this.labelErrorDigital = new System.Windows.Forms.Label();
+            this.labelAlarmDigital = new System.Windows.Forms.Label();
+            this.labelWarningDigital = new System.Windows.Forms.Label();
+            this.label13 = new System.Windows.Forms.Label();
+            this.labelConnect = new System.Windows.Forms.Label();
+            this.label12 = new System.Windows.Forms.Label();
+            this.backgroundWorker1 = new System.ComponentModel.BackgroundWorker();
+            this.timerDigitalOut = new System.Windows.Forms.Timer(this.components);
+            this.bindingSource1 = new System.Windows.Forms.BindingSource(this.components);
+            this.ModbusRtu = new System.IO.Ports.SerialPort(this.components);
             this.toolStrip1.SuspendLayout();
             this.statusStrip1.SuspendLayout();
             this.menuStrip1.SuspendLayout();
@@ -150,14 +186,21 @@ namespace ShaftpowerTest
             this.groupBox6.SuspendLayout();
             this.groupBox5.SuspendLayout();
             this.tabPageTCFI.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridViewTcfiList)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.zoomTrackBarControl3)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.zoomTrackBarControl3.Properties)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.zoomTrackBarControl2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.zoomTrackBarControl2.Properties)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.zoomTrackBarControl1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.zoomTrackBarControl1.Properties)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridViewTcfiList)).BeginInit();
             this.Modbus.SuspendLayout();
+            this.tabPageWago.SuspendLayout();
+            this.groupBoxWago.SuspendLayout();
+            this.groupBoxModuleEnabled.SuspendLayout();
+            this.groupBoxTypeConnection.SuspendLayout();
+            this.groupBoxAnalogOutputs.SuspendLayout();
+            this.groupBoxDigitalOut.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.bindingSource1)).BeginInit();
             this.SuspendLayout();
             // 
             // toolStrip1
@@ -291,6 +334,12 @@ namespace ShaftpowerTest
             // 
             this.timerNmeaOutput.Interval = 2000;
             this.timerNmeaOutput.Tick += new System.EventHandler(this.timerNmeaOutput_Tick);
+            // 
+            // timerModbus
+            // 
+            this.timerModbus.Enabled = true;
+            this.timerModbus.Interval = 2000;
+            this.timerModbus.Tick += new System.EventHandler(this.timerModbus_Tick);
             // 
             // menuStrip1
             // 
@@ -461,6 +510,8 @@ namespace ShaftpowerTest
             // 
             // tabPageShaft
             // 
+            this.tabPageShaft.Controls.Add(this.textBoxEEXITestBox);
+            this.tabPageShaft.Controls.Add(this.textBox1);
             this.tabPageShaft.Controls.Add(this.textBox2);
             this.tabPageShaft.Controls.Add(this.dataGridViewShaft);
             this.tabPageShaft.Controls.Add(this.groupBox3);
@@ -476,16 +527,41 @@ namespace ShaftpowerTest
             this.tabPageShaft.Text = "Shaft";
             this.tabPageShaft.UseVisualStyleBackColor = true;
             // 
+            // textBoxEEXITestBox
+            // 
+            this.textBoxEEXITestBox.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.textBoxEEXITestBox.Location = new System.Drawing.Point(1508, 540);
+            this.textBoxEEXITestBox.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.textBoxEEXITestBox.Name = "textBoxEEXITestBox";
+            this.textBoxEEXITestBox.Size = new System.Drawing.Size(104, 28);
+            this.textBoxEEXITestBox.TabIndex = 14;
+            this.textBoxEEXITestBox.Text = " ";
+            this.textBoxEEXITestBox.TextAlign = System.Windows.Forms.HorizontalAlignment.Right;
+            this.textBoxEEXITestBox.Visible = false;
+            // 
+            // textBox1
+            // 
+            this.textBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.textBox1.Location = new System.Drawing.Point(1508, 578);
+            this.textBox1.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.textBox1.Name = "textBox1";
+            this.textBox1.Size = new System.Drawing.Size(104, 28);
+            this.textBox1.TabIndex = 15;
+            this.textBox1.Text = " ";
+            this.textBox1.TextAlign = System.Windows.Forms.HorizontalAlignment.Right;
+            this.textBox1.Visible = false;
+            // 
             // textBox2
             // 
             this.textBox2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox2.Location = new System.Drawing.Point(1520, 503);
+            this.textBox2.Location = new System.Drawing.Point(1508, 616);
             this.textBox2.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBox2.Name = "textBox2";
             this.textBox2.Size = new System.Drawing.Size(104, 28);
             this.textBox2.TabIndex = 16;
             this.textBox2.Text = " ";
             this.textBox2.TextAlign = System.Windows.Forms.HorizontalAlignment.Right;
+            this.textBox2.Visible = false;
             // 
             // dataGridViewShaft
             // 
@@ -495,14 +571,14 @@ namespace ShaftpowerTest
             | System.Windows.Forms.AnchorStyles.Left)));
             this.dataGridViewShaft.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.AllCells;
             this.dataGridViewShaft.BackgroundColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle7.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle7.BackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle7.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle7.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle7.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle7.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle7.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dataGridViewShaft.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle7;
+            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle1.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dataGridViewShaft.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
             this.dataGridViewShaft.ColumnHeadersHeight = 32;
             this.dataGridViewShaft.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
             this.dataGridViewShaft.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
@@ -511,30 +587,30 @@ namespace ShaftpowerTest
             this.dataGridViewTextBoxColumn3,
             this.dataGridViewTextBoxColumn4,
             this.dataGridViewTextBoxColumn5});
-            dataGridViewCellStyle9.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
-            dataGridViewCellStyle9.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle9.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle9.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle9.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle9.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle9.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dataGridViewShaft.DefaultCellStyle = dataGridViewCellStyle9;
-            this.dataGridViewShaft.Location = new System.Drawing.Point(22, 123);
+            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
+            dataGridViewCellStyle3.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle3.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dataGridViewShaft.DefaultCellStyle = dataGridViewCellStyle3;
+            this.dataGridViewShaft.Location = new System.Drawing.Point(22, 164);
             this.dataGridViewShaft.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.dataGridViewShaft.MultiSelect = false;
             this.dataGridViewShaft.Name = "dataGridViewShaft";
             this.dataGridViewShaft.RowHeadersWidth = 62;
             this.dataGridViewShaft.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dataGridViewShaft.Size = new System.Drawing.Size(1228, 635);
+            this.dataGridViewShaft.Size = new System.Drawing.Size(918, 635);
             this.dataGridViewShaft.TabIndex = 11;
             this.dataGridViewShaft.SelectionChanged += new System.EventHandler(this.dataGridViewShaft_SelectionChanged);
             // 
             // dataGridViewTextBoxColumn1
             // 
             this.dataGridViewTextBoxColumn1.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
-            dataGridViewCellStyle8.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle8.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dataGridViewTextBoxColumn1.DefaultCellStyle = dataGridViewCellStyle8;
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dataGridViewTextBoxColumn1.DefaultCellStyle = dataGridViewCellStyle2;
             this.dataGridViewTextBoxColumn1.HeaderText = "Comment";
             this.dataGridViewTextBoxColumn1.MinimumWidth = 8;
             this.dataGridViewTextBoxColumn1.Name = "dataGridViewTextBoxColumn1";
@@ -579,8 +655,6 @@ namespace ShaftpowerTest
             // 
             // groupBox3
             // 
-            this.groupBox3.Controls.Add(this.textBox1);
-            this.groupBox3.Controls.Add(this.textBoxEEXITestBox);
             this.groupBox3.Controls.Add(this.checkBoxEEXISim);
             this.groupBox3.Controls.Add(this.checkBoxFaultyMsg);
             this.groupBox3.Controls.Add(this.checkBoxClockwise);
@@ -590,35 +664,13 @@ namespace ShaftpowerTest
             this.groupBox3.Controls.Add(this.label7);
             this.groupBox3.Controls.Add(this.textBoxSensor1);
             this.groupBox3.Controls.Add(this.label6);
-            this.groupBox3.Location = new System.Drawing.Point(1292, 123);
+            this.groupBox3.Location = new System.Drawing.Point(958, 164);
             this.groupBox3.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.groupBox3.Name = "groupBox3";
             this.groupBox3.Padding = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.groupBox3.Size = new System.Drawing.Size(344, 380);
             this.groupBox3.TabIndex = 10;
             this.groupBox3.TabStop = false;
-            // 
-            // textBox1
-            // 
-            this.textBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox1.Location = new System.Drawing.Point(228, 338);
-            this.textBox1.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(104, 28);
-            this.textBox1.TabIndex = 15;
-            this.textBox1.Text = " ";
-            this.textBox1.TextAlign = System.Windows.Forms.HorizontalAlignment.Right;
-            // 
-            // textBoxEEXITestBox
-            // 
-            this.textBoxEEXITestBox.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBoxEEXITestBox.Location = new System.Drawing.Point(228, 303);
-            this.textBoxEEXITestBox.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
-            this.textBoxEEXITestBox.Name = "textBoxEEXITestBox";
-            this.textBoxEEXITestBox.Size = new System.Drawing.Size(104, 28);
-            this.textBoxEEXITestBox.TabIndex = 14;
-            this.textBoxEEXITestBox.Text = " ";
-            this.textBoxEEXITestBox.TextAlign = System.Windows.Forms.HorizontalAlignment.Right;
             // 
             // checkBoxEEXISim
             // 
@@ -668,6 +720,7 @@ namespace ShaftpowerTest
             this.textBoxSpeed.TabIndex = 7;
             this.textBoxSpeed.Text = " 50";
             this.textBoxSpeed.TextAlign = System.Windows.Forms.HorizontalAlignment.Right;
+            this.textBoxSpeed.TextChanged += new System.EventHandler(this.textBoxSpeed_TextChanged);
             // 
             // label8
             // 
@@ -728,7 +781,7 @@ namespace ShaftpowerTest
             // 
             this.label5.AutoSize = true;
             this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.Location = new System.Drawing.Point(18, 28);
+            this.label5.Location = new System.Drawing.Point(17, 102);
             this.label5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(98, 25);
@@ -738,7 +791,7 @@ namespace ShaftpowerTest
             // comboBoxShaftpowerPort
             // 
             this.comboBoxShaftpowerPort.FormattingEnabled = true;
-            this.comboBoxShaftpowerPort.Location = new System.Drawing.Point(128, 26);
+            this.comboBoxShaftpowerPort.Location = new System.Drawing.Point(123, 102);
             this.comboBoxShaftpowerPort.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.comboBoxShaftpowerPort.Name = "comboBoxShaftpowerPort";
             this.comboBoxShaftpowerPort.Size = new System.Drawing.Size(180, 28);
@@ -752,7 +805,7 @@ namespace ShaftpowerTest
             this.checkBoxShaftpower.Checked = true;
             this.checkBoxShaftpower.CheckState = System.Windows.Forms.CheckState.Checked;
             this.checkBoxShaftpower.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBoxShaftpower.Location = new System.Drawing.Point(22, 85);
+            this.checkBoxShaftpower.Location = new System.Drawing.Point(22, 46);
             this.checkBoxShaftpower.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.checkBoxShaftpower.Name = "checkBoxShaftpower";
             this.checkBoxShaftpower.Size = new System.Drawing.Size(212, 29);
@@ -782,14 +835,15 @@ namespace ShaftpowerTest
             // groupBox11
             // 
             this.groupBox11.Controls.Add(this.textBox4);
+            this.groupBox11.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.groupBox11.Location = new System.Drawing.Point(980, 43);
             this.groupBox11.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.groupBox11.Name = "groupBox11";
             this.groupBox11.Padding = new System.Windows.Forms.Padding(4, 5, 4, 5);
-            this.groupBox11.Size = new System.Drawing.Size(520, 708);
+            this.groupBox11.Size = new System.Drawing.Size(520, 646);
             this.groupBox11.TabIndex = 18;
             this.groupBox11.TabStop = false;
-            this.groupBox11.Text = "groupBox11";
+            this.groupBox11.Text = "Output";
             // 
             // textBox4
             // 
@@ -797,8 +851,9 @@ namespace ShaftpowerTest
             this.textBox4.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textBox4.Multiline = true;
             this.textBox4.Name = "textBox4";
-            this.textBox4.Size = new System.Drawing.Size(433, 638);
+            this.textBox4.Size = new System.Drawing.Size(433, 557);
             this.textBox4.TabIndex = 0;
+            this.textBox4.TextChanged += new System.EventHandler(this.textBox4_TextChanged);
             // 
             // groupBox10
             // 
@@ -842,6 +897,8 @@ namespace ShaftpowerTest
             // checkBoxMwv
             // 
             this.checkBoxMwv.AutoSize = true;
+            this.checkBoxMwv.Checked = true;
+            this.checkBoxMwv.CheckState = System.Windows.Forms.CheckState.Checked;
             this.checkBoxMwv.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkBoxMwv.Location = new System.Drawing.Point(9, 44);
             this.checkBoxMwv.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
@@ -1083,9 +1140,6 @@ namespace ShaftpowerTest
             // tabPageTCFI
             // 
             this.tabPageTCFI.Controls.Add(this.checkBoxTCFIenabled);
-            this.tabPageTCFI.Controls.Add(this.zoomTrackBarControl3);
-            this.tabPageTCFI.Controls.Add(this.zoomTrackBarControl2);
-            this.tabPageTCFI.Controls.Add(this.zoomTrackBarControl1);
             this.tabPageTCFI.Controls.Add(this.label1);
             this.tabPageTCFI.Controls.Add(this.textBoxNrOfTcfi);
             this.tabPageTCFI.Controls.Add(this.dataGridViewTcfiList);
@@ -1103,13 +1157,123 @@ namespace ShaftpowerTest
             this.checkBoxTCFIenabled.AutoSize = true;
             this.checkBoxTCFIenabled.Checked = true;
             this.checkBoxTCFIenabled.CheckState = System.Windows.Forms.CheckState.Checked;
-            this.checkBoxTCFIenabled.Location = new System.Drawing.Point(22, 85);
+            this.checkBoxTCFIenabled.Location = new System.Drawing.Point(177, 38);
             this.checkBoxTCFIenabled.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.checkBoxTCFIenabled.Name = "checkBoxTCFIenabled";
             this.checkBoxTCFIenabled.Size = new System.Drawing.Size(85, 24);
             this.checkBoxTCFIenabled.TabIndex = 6;
             this.checkBoxTCFIenabled.Text = "Enable";
             this.checkBoxTCFIenabled.UseVisualStyleBackColor = true;
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Location = new System.Drawing.Point(12, 35);
+            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(71, 25);
+            this.label1.TabIndex = 2;
+            this.label1.Text = "TCFI\'s";
+            // 
+            // textBoxNrOfTcfi
+            // 
+            this.textBoxNrOfTcfi.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.textBoxNrOfTcfi.Location = new System.Drawing.Point(92, 31);
+            this.textBoxNrOfTcfi.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.textBoxNrOfTcfi.Multiline = true;
+            this.textBoxNrOfTcfi.Name = "textBoxNrOfTcfi";
+            this.textBoxNrOfTcfi.Size = new System.Drawing.Size(55, 29);
+            this.textBoxNrOfTcfi.TabIndex = 1;
+            this.textBoxNrOfTcfi.Text = "3";
+            // 
+            // dataGridViewTcfiList
+            // 
+            this.dataGridViewTcfiList.AllowUserToAddRows = false;
+            this.dataGridViewTcfiList.AllowUserToDeleteRows = false;
+            this.dataGridViewTcfiList.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left)));
+            this.dataGridViewTcfiList.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.AllCells;
+            this.dataGridViewTcfiList.BackgroundColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle4.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle4.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle4.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle4.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle4.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle4.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle4.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dataGridViewTcfiList.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle4;
+            this.dataGridViewTcfiList.ColumnHeadersHeight = 32;
+            this.dataGridViewTcfiList.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
+            this.dataGridViewTcfiList.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.ColumnTcfi,
+            this.ColumnFrequenz,
+            this.Column1,
+            this.ColumnFrequenzOut,
+            this.ColumnTempOut});
+            dataGridViewCellStyle6.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
+            dataGridViewCellStyle6.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle6.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle6.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle6.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle6.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle6.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dataGridViewTcfiList.DefaultCellStyle = dataGridViewCellStyle6;
+            this.dataGridViewTcfiList.Location = new System.Drawing.Point(17, 85);
+            this.dataGridViewTcfiList.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.dataGridViewTcfiList.Name = "dataGridViewTcfiList";
+            this.dataGridViewTcfiList.RowHeadersWidth = 62;
+            this.dataGridViewTcfiList.Size = new System.Drawing.Size(989, 675);
+            this.dataGridViewTcfiList.TabIndex = 0;
+            this.dataGridViewTcfiList.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView1_CellContentClick);
+            // 
+            // ColumnTcfi
+            // 
+            this.ColumnTcfi.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
+            dataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle5.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.ColumnTcfi.DefaultCellStyle = dataGridViewCellStyle5;
+            this.ColumnTcfi.HeaderText = "TCFI";
+            this.ColumnTcfi.MinimumWidth = 8;
+            this.ColumnTcfi.Name = "ColumnTcfi";
+            this.ColumnTcfi.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
+            this.ColumnTcfi.Width = 200;
+            // 
+            // ColumnFrequenz
+            // 
+            this.ColumnFrequenz.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
+            this.ColumnFrequenz.HeaderText = "Frequenz in";
+            this.ColumnFrequenz.MinimumWidth = 8;
+            this.ColumnFrequenz.Name = "ColumnFrequenz";
+            this.ColumnFrequenz.Width = 150;
+            // 
+            // Column1
+            // 
+            this.Column1.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
+            this.Column1.HeaderText = "Temp in";
+            this.Column1.MinimumWidth = 8;
+            this.Column1.Name = "Column1";
+            this.Column1.Width = 125;
+            // 
+            // ColumnFrequenzOut
+            // 
+            this.ColumnFrequenzOut.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
+            this.ColumnFrequenzOut.HeaderText = "Frequenz Out";
+            this.ColumnFrequenzOut.MinimumWidth = 8;
+            this.ColumnFrequenzOut.Name = "ColumnFrequenzOut";
+            this.ColumnFrequenzOut.Resizable = System.Windows.Forms.DataGridViewTriState.True;
+            this.ColumnFrequenzOut.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
+            this.ColumnFrequenzOut.Width = 150;
+            // 
+            // ColumnTempOut
+            // 
+            this.ColumnTempOut.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
+            this.ColumnTempOut.HeaderText = "Temp out";
+            this.ColumnTempOut.MinimumWidth = 8;
+            this.ColumnTempOut.Name = "ColumnTempOut";
+            this.ColumnTempOut.Resizable = System.Windows.Forms.DataGridViewTriState.True;
+            this.ColumnTempOut.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
+            this.ColumnTempOut.Width = 125;
             // 
             // zoomTrackBarControl3
             // 
@@ -1159,116 +1323,6 @@ namespace ShaftpowerTest
             this.zoomTrackBarControl1.TabIndex = 3;
             this.zoomTrackBarControl1.EditValueChanged += new System.EventHandler(this.trackBarControl1_EditValueChanged);
             // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(12, 35);
-            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(71, 25);
-            this.label1.TabIndex = 2;
-            this.label1.Text = "TCFI\'s";
-            // 
-            // textBoxNrOfTcfi
-            // 
-            this.textBoxNrOfTcfi.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBoxNrOfTcfi.Location = new System.Drawing.Point(92, 31);
-            this.textBoxNrOfTcfi.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
-            this.textBoxNrOfTcfi.Multiline = true;
-            this.textBoxNrOfTcfi.Name = "textBoxNrOfTcfi";
-            this.textBoxNrOfTcfi.Size = new System.Drawing.Size(55, 29);
-            this.textBoxNrOfTcfi.TabIndex = 1;
-            this.textBoxNrOfTcfi.Text = "3";
-            // 
-            // dataGridViewTcfiList
-            // 
-            this.dataGridViewTcfiList.AllowUserToAddRows = false;
-            this.dataGridViewTcfiList.AllowUserToDeleteRows = false;
-            this.dataGridViewTcfiList.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left)));
-            this.dataGridViewTcfiList.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.AllCells;
-            this.dataGridViewTcfiList.BackgroundColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle10.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle10.BackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle10.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle10.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle10.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle10.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle10.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dataGridViewTcfiList.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle10;
-            this.dataGridViewTcfiList.ColumnHeadersHeight = 32;
-            this.dataGridViewTcfiList.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
-            this.dataGridViewTcfiList.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
-            this.ColumnTcfi,
-            this.ColumnFrequenz,
-            this.Column1,
-            this.ColumnFrequenzOut,
-            this.ColumnTempOut});
-            dataGridViewCellStyle12.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
-            dataGridViewCellStyle12.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle12.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle12.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle12.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle12.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle12.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dataGridViewTcfiList.DefaultCellStyle = dataGridViewCellStyle12;
-            this.dataGridViewTcfiList.Location = new System.Drawing.Point(22, 120);
-            this.dataGridViewTcfiList.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
-            this.dataGridViewTcfiList.Name = "dataGridViewTcfiList";
-            this.dataGridViewTcfiList.RowHeadersWidth = 62;
-            this.dataGridViewTcfiList.Size = new System.Drawing.Size(1392, 675);
-            this.dataGridViewTcfiList.TabIndex = 0;
-            this.dataGridViewTcfiList.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView1_CellContentClick);
-            // 
-            // ColumnTcfi
-            // 
-            this.ColumnTcfi.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
-            dataGridViewCellStyle11.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle11.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.ColumnTcfi.DefaultCellStyle = dataGridViewCellStyle11;
-            this.ColumnTcfi.HeaderText = "TCFI";
-            this.ColumnTcfi.MinimumWidth = 8;
-            this.ColumnTcfi.Name = "ColumnTcfi";
-            this.ColumnTcfi.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
-            this.ColumnTcfi.Width = 200;
-            // 
-            // ColumnFrequenz
-            // 
-            this.ColumnFrequenz.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
-            this.ColumnFrequenz.HeaderText = "Frequenz in";
-            this.ColumnFrequenz.MinimumWidth = 8;
-            this.ColumnFrequenz.Name = "ColumnFrequenz";
-            this.ColumnFrequenz.Width = 150;
-            // 
-            // Column1
-            // 
-            this.Column1.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
-            this.Column1.HeaderText = "Temp in";
-            this.Column1.MinimumWidth = 8;
-            this.Column1.Name = "Column1";
-            this.Column1.Width = 125;
-            // 
-            // ColumnFrequenzOut
-            // 
-            this.ColumnFrequenzOut.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
-            this.ColumnFrequenzOut.HeaderText = "Frequenz Out";
-            this.ColumnFrequenzOut.MinimumWidth = 8;
-            this.ColumnFrequenzOut.Name = "ColumnFrequenzOut";
-            this.ColumnFrequenzOut.Resizable = System.Windows.Forms.DataGridViewTriState.True;
-            this.ColumnFrequenzOut.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
-            this.ColumnFrequenzOut.Width = 150;
-            // 
-            // ColumnTempOut
-            // 
-            this.ColumnTempOut.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
-            this.ColumnTempOut.HeaderText = "Temp out";
-            this.ColumnTempOut.MinimumWidth = 8;
-            this.ColumnTempOut.Name = "ColumnTempOut";
-            this.ColumnTempOut.Resizable = System.Windows.Forms.DataGridViewTriState.True;
-            this.ColumnTempOut.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
-            this.ColumnTempOut.Width = 125;
-            // 
             // Modbus
             // 
             this.Modbus.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
@@ -1278,12 +1332,366 @@ namespace ShaftpowerTest
             this.Modbus.Controls.Add(this.tabPageGpsSpeed);
             this.Modbus.Controls.Add(this.tabPageShaft);
             this.Modbus.Controls.Add(this.tabPage1);
-            this.Modbus.Location = new System.Drawing.Point(8, 97);
+            this.Modbus.Controls.Add(this.tabPageWago);
+            this.Modbus.Location = new System.Drawing.Point(9, 97);
             this.Modbus.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.Modbus.Name = "Modbus";
             this.Modbus.SelectedIndex = 0;
             this.Modbus.Size = new System.Drawing.Size(2214, 868);
             this.Modbus.TabIndex = 11;
+            // 
+            // tabPageWago
+            // 
+            this.tabPageWago.Controls.Add(this.groupBoxWago);
+            this.tabPageWago.Location = new System.Drawing.Point(4, 29);
+            this.tabPageWago.Name = "tabPageWago";
+            this.tabPageWago.Size = new System.Drawing.Size(2206, 835);
+            this.tabPageWago.TabIndex = 4;
+            this.tabPageWago.Text = "I/O Output";
+            this.tabPageWago.UseVisualStyleBackColor = true;
+            // 
+            // groupBoxWago
+            // 
+            this.groupBoxWago.Controls.Add(this.comboBox1);
+            this.groupBoxWago.Controls.Add(this.groupBoxModuleEnabled);
+            this.groupBoxWago.Controls.Add(this.btn_Start);
+            this.groupBoxWago.Controls.Add(this.groupBoxTypeConnection);
+            this.groupBoxWago.Controls.Add(this.groupBoxAnalogOutputs);
+            this.groupBoxWago.Controls.Add(this.label14);
+            this.groupBoxWago.Controls.Add(this.groupBoxDigitalOut);
+            this.groupBoxWago.Controls.Add(this.label13);
+            this.groupBoxWago.Controls.Add(this.labelConnect);
+            this.groupBoxWago.Controls.Add(this.label12);
+            this.groupBoxWago.Location = new System.Drawing.Point(536, 42);
+            this.groupBoxWago.Name = "groupBoxWago";
+            this.groupBoxWago.Size = new System.Drawing.Size(685, 600);
+            this.groupBoxWago.TabIndex = 0;
+            this.groupBoxWago.TabStop = false;
+            // 
+            // comboBox1
+            // 
+            this.comboBox1.FormattingEnabled = true;
+            this.comboBox1.Location = new System.Drawing.Point(346, 161);
+            this.comboBox1.Name = "comboBox1";
+            this.comboBox1.Size = new System.Drawing.Size(182, 28);
+            this.comboBox1.TabIndex = 25;
+            // 
+            // groupBoxModuleEnabled
+            // 
+            this.groupBoxModuleEnabled.Controls.Add(this.checkBoxDigitalModuleEnabled);
+            this.groupBoxModuleEnabled.Controls.Add(this.checkBoxAnalogModuleEnabled);
+            this.groupBoxModuleEnabled.Location = new System.Drawing.Point(346, 42);
+            this.groupBoxModuleEnabled.Name = "groupBoxModuleEnabled";
+            this.groupBoxModuleEnabled.Size = new System.Drawing.Size(182, 108);
+            this.groupBoxModuleEnabled.TabIndex = 24;
+            this.groupBoxModuleEnabled.TabStop = false;
+            // 
+            // checkBoxDigitalModuleEnabled
+            // 
+            this.checkBoxDigitalModuleEnabled.AutoSize = true;
+            this.checkBoxDigitalModuleEnabled.Checked = true;
+            this.checkBoxDigitalModuleEnabled.CheckState = System.Windows.Forms.CheckState.Checked;
+            this.checkBoxDigitalModuleEnabled.Location = new System.Drawing.Point(29, 69);
+            this.checkBoxDigitalModuleEnabled.Name = "checkBoxDigitalModuleEnabled";
+            this.checkBoxDigitalModuleEnabled.Size = new System.Drawing.Size(133, 24);
+            this.checkBoxDigitalModuleEnabled.TabIndex = 1;
+            this.checkBoxDigitalModuleEnabled.Text = "Digital Enable";
+            this.checkBoxDigitalModuleEnabled.UseVisualStyleBackColor = true;
+            this.checkBoxDigitalModuleEnabled.CheckedChanged += new System.EventHandler(this.checkBoxDigitalModuleEnabled_CheckedChanged);
+            // 
+            // checkBoxAnalogModuleEnabled
+            // 
+            this.checkBoxAnalogModuleEnabled.AutoSize = true;
+            this.checkBoxAnalogModuleEnabled.Checked = true;
+            this.checkBoxAnalogModuleEnabled.CheckState = System.Windows.Forms.CheckState.Checked;
+            this.checkBoxAnalogModuleEnabled.Location = new System.Drawing.Point(29, 27);
+            this.checkBoxAnalogModuleEnabled.Name = "checkBoxAnalogModuleEnabled";
+            this.checkBoxAnalogModuleEnabled.Size = new System.Drawing.Size(139, 24);
+            this.checkBoxAnalogModuleEnabled.TabIndex = 0;
+            this.checkBoxAnalogModuleEnabled.Text = "Analog Enable";
+            this.checkBoxAnalogModuleEnabled.UseVisualStyleBackColor = true;
+            this.checkBoxAnalogModuleEnabled.CheckedChanged += new System.EventHandler(this.checkBoxAnalogModuleEnabled_CheckedChanged);
+            // 
+            // btn_Start
+            // 
+            this.btn_Start.Location = new System.Drawing.Point(64, 156);
+            this.btn_Start.Name = "btn_Start";
+            this.btn_Start.Size = new System.Drawing.Size(128, 36);
+            this.btn_Start.TabIndex = 23;
+            this.btn_Start.Text = "START";
+            this.btn_Start.UseVisualStyleBackColor = true;
+            this.btn_Start.Click += new System.EventHandler(this.btn_Start_Click);
+            // 
+            // groupBoxTypeConnection
+            // 
+            this.groupBoxTypeConnection.Controls.Add(this.radioButtonWago);
+            this.groupBoxTypeConnection.Controls.Add(this.radioButtonBeijer);
+            this.groupBoxTypeConnection.Location = new System.Drawing.Point(37, 42);
+            this.groupBoxTypeConnection.Name = "groupBoxTypeConnection";
+            this.groupBoxTypeConnection.Size = new System.Drawing.Size(169, 108);
+            this.groupBoxTypeConnection.TabIndex = 22;
+            this.groupBoxTypeConnection.TabStop = false;
+            // 
+            // radioButtonWago
+            // 
+            this.radioButtonWago.AutoSize = true;
+            this.radioButtonWago.Checked = true;
+            this.radioButtonWago.Location = new System.Drawing.Point(15, 68);
+            this.radioButtonWago.Name = "radioButtonWago";
+            this.radioButtonWago.Size = new System.Drawing.Size(76, 24);
+            this.radioButtonWago.TabIndex = 3;
+            this.radioButtonWago.TabStop = true;
+            this.radioButtonWago.Text = "Wago";
+            this.radioButtonWago.UseVisualStyleBackColor = true;
+            this.radioButtonWago.CheckedChanged += new System.EventHandler(this.radioButton2_CheckedChanged);
+            // 
+            // radioButtonBeijer
+            // 
+            this.radioButtonBeijer.AutoSize = true;
+            this.radioButtonBeijer.Location = new System.Drawing.Point(15, 25);
+            this.radioButtonBeijer.Name = "radioButtonBeijer";
+            this.radioButtonBeijer.Size = new System.Drawing.Size(74, 24);
+            this.radioButtonBeijer.TabIndex = 2;
+            this.radioButtonBeijer.Text = "Beijer";
+            this.radioButtonBeijer.UseVisualStyleBackColor = true;
+            this.radioButtonBeijer.CheckedChanged += new System.EventHandler(this.radioButtonWago_CheckedChanged);
+            // 
+            // groupBoxAnalogOutputs
+            // 
+            this.groupBoxAnalogOutputs.Controls.Add(this.labelAvgNumber);
+            this.groupBoxAnalogOutputs.Controls.Add(this.labelTorquNumber);
+            this.groupBoxAnalogOutputs.Controls.Add(this.labelRpmNumber);
+            this.groupBoxAnalogOutputs.Controls.Add(this.labelPowerNumber);
+            this.groupBoxAnalogOutputs.Controls.Add(this.label15);
+            this.groupBoxAnalogOutputs.Controls.Add(this.labelAnalogAvg);
+            this.groupBoxAnalogOutputs.Controls.Add(this.labelAnalogTorque);
+            this.groupBoxAnalogOutputs.Controls.Add(this.labelAnalogRpm);
+            this.groupBoxAnalogOutputs.Controls.Add(this.labelAnalogPower);
+            this.groupBoxAnalogOutputs.Location = new System.Drawing.Point(346, 291);
+            this.groupBoxAnalogOutputs.Name = "groupBoxAnalogOutputs";
+            this.groupBoxAnalogOutputs.Size = new System.Drawing.Size(227, 195);
+            this.groupBoxAnalogOutputs.TabIndex = 21;
+            this.groupBoxAnalogOutputs.TabStop = false;
+            // 
+            // labelAvgNumber
+            // 
+            this.labelAvgNumber.AutoSize = true;
+            this.labelAvgNumber.Location = new System.Drawing.Point(130, 154);
+            this.labelAvgNumber.Name = "labelAvgNumber";
+            this.labelAvgNumber.Size = new System.Drawing.Size(33, 20);
+            this.labelAvgNumber.TabIndex = 8;
+            this.labelAvgNumber.Text = "mA";
+            // 
+            // labelTorquNumber
+            // 
+            this.labelTorquNumber.AutoSize = true;
+            this.labelTorquNumber.Location = new System.Drawing.Point(130, 107);
+            this.labelTorquNumber.Name = "labelTorquNumber";
+            this.labelTorquNumber.Size = new System.Drawing.Size(33, 20);
+            this.labelTorquNumber.TabIndex = 7;
+            this.labelTorquNumber.Text = "mA";
+            // 
+            // labelRpmNumber
+            // 
+            this.labelRpmNumber.AutoSize = true;
+            this.labelRpmNumber.Location = new System.Drawing.Point(130, 72);
+            this.labelRpmNumber.Name = "labelRpmNumber";
+            this.labelRpmNumber.Size = new System.Drawing.Size(33, 20);
+            this.labelRpmNumber.TabIndex = 6;
+            this.labelRpmNumber.Text = "mA";
+            // 
+            // labelPowerNumber
+            // 
+            this.labelPowerNumber.AutoSize = true;
+            this.labelPowerNumber.Location = new System.Drawing.Point(130, 31);
+            this.labelPowerNumber.Name = "labelPowerNumber";
+            this.labelPowerNumber.Size = new System.Drawing.Size(33, 20);
+            this.labelPowerNumber.TabIndex = 5;
+            this.labelPowerNumber.Text = "mA";
+            // 
+            // label15
+            // 
+            this.label15.AutoSize = true;
+            this.label15.Location = new System.Drawing.Point(124, 31);
+            this.label15.Name = "label15";
+            this.label15.Size = new System.Drawing.Size(0, 20);
+            this.label15.TabIndex = 4;
+            // 
+            // labelAnalogAvg
+            // 
+            this.labelAnalogAvg.AutoSize = true;
+            this.labelAnalogAvg.Location = new System.Drawing.Point(6, 154);
+            this.labelAnalogAvg.Name = "labelAnalogAvg";
+            this.labelAnalogAvg.Size = new System.Drawing.Size(96, 20);
+            this.labelAnalogAvg.TabIndex = 3;
+            this.labelAnalogAvg.Text = "Avg Power  :";
+            // 
+            // labelAnalogTorque
+            // 
+            this.labelAnalogTorque.AutoSize = true;
+            this.labelAnalogTorque.Location = new System.Drawing.Point(6, 107);
+            this.labelAnalogTorque.Name = "labelAnalogTorque";
+            this.labelAnalogTorque.Size = new System.Drawing.Size(71, 20);
+            this.labelAnalogTorque.TabIndex = 2;
+            this.labelAnalogTorque.Text = "Torque  :";
+            // 
+            // labelAnalogRpm
+            // 
+            this.labelAnalogRpm.AutoSize = true;
+            this.labelAnalogRpm.Location = new System.Drawing.Point(6, 72);
+            this.labelAnalogRpm.Name = "labelAnalogRpm";
+            this.labelAnalogRpm.Size = new System.Drawing.Size(55, 20);
+            this.labelAnalogRpm.TabIndex = 1;
+            this.labelAnalogRpm.Text = "Rpm  :";
+            // 
+            // labelAnalogPower
+            // 
+            this.labelAnalogPower.AutoSize = true;
+            this.labelAnalogPower.Location = new System.Drawing.Point(6, 31);
+            this.labelAnalogPower.Name = "labelAnalogPower";
+            this.labelAnalogPower.Size = new System.Drawing.Size(61, 20);
+            this.labelAnalogPower.TabIndex = 0;
+            this.labelAnalogPower.Text = "Power :";
+            // 
+            // label14
+            // 
+            this.label14.AutoSize = true;
+            this.label14.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label14.Location = new System.Drawing.Point(378, 263);
+            this.label14.Name = "label14";
+            this.label14.Size = new System.Drawing.Size(148, 25);
+            this.label14.TabIndex = 20;
+            this.label14.Text = "Analog Outputs";
+            // 
+            // groupBoxDigitalOut
+            // 
+            this.groupBoxDigitalOut.Controls.Add(this.artanPanelError);
+            this.groupBoxDigitalOut.Controls.Add(this.artanPanelAlarm);
+            this.groupBoxDigitalOut.Controls.Add(this.artanPanelWarning);
+            this.groupBoxDigitalOut.Controls.Add(this.artanPanel4);
+            this.groupBoxDigitalOut.Controls.Add(this.labelErrorDigital);
+            this.groupBoxDigitalOut.Controls.Add(this.labelAlarmDigital);
+            this.groupBoxDigitalOut.Controls.Add(this.labelWarningDigital);
+            this.groupBoxDigitalOut.Location = new System.Drawing.Point(37, 291);
+            this.groupBoxDigitalOut.Name = "groupBoxDigitalOut";
+            this.groupBoxDigitalOut.Size = new System.Drawing.Size(164, 195);
+            this.groupBoxDigitalOut.TabIndex = 19;
+            this.groupBoxDigitalOut.TabStop = false;
+            // 
+            // artanPanelError
+            // 
+            this.artanPanelError.BackColor = System.Drawing.Color.White;
+            this.artanPanelError.BorderRadius = 25;
+            this.artanPanelError.ForeColor = System.Drawing.Color.Black;
+            this.artanPanelError.GradientAngle = 90F;
+            this.artanPanelError.GradientBottonColor = System.Drawing.Color.Crimson;
+            this.artanPanelError.GradientTopColor = System.Drawing.Color.Crimson;
+            this.artanPanelError.Location = new System.Drawing.Point(92, 149);
+            this.artanPanelError.Name = "artanPanelError";
+            this.artanPanelError.Size = new System.Drawing.Size(25, 25);
+            this.artanPanelError.TabIndex = 22;
+            // 
+            // artanPanelAlarm
+            // 
+            this.artanPanelAlarm.BackColor = System.Drawing.Color.White;
+            this.artanPanelAlarm.BorderRadius = 25;
+            this.artanPanelAlarm.ForeColor = System.Drawing.Color.Black;
+            this.artanPanelAlarm.GradientAngle = 90F;
+            this.artanPanelAlarm.GradientBottonColor = System.Drawing.Color.Crimson;
+            this.artanPanelAlarm.GradientTopColor = System.Drawing.Color.Crimson;
+            this.artanPanelAlarm.Location = new System.Drawing.Point(92, 102);
+            this.artanPanelAlarm.Name = "artanPanelAlarm";
+            this.artanPanelAlarm.Size = new System.Drawing.Size(25, 25);
+            this.artanPanelAlarm.TabIndex = 21;
+            // 
+            // artanPanelWarning
+            // 
+            this.artanPanelWarning.BackColor = System.Drawing.Color.White;
+            this.artanPanelWarning.BorderRadius = 25;
+            this.artanPanelWarning.ForeColor = System.Drawing.Color.Black;
+            this.artanPanelWarning.GradientAngle = 90F;
+            this.artanPanelWarning.GradientBottonColor = System.Drawing.Color.Crimson;
+            this.artanPanelWarning.GradientTopColor = System.Drawing.Color.Crimson;
+            this.artanPanelWarning.Location = new System.Drawing.Point(92, 50);
+            this.artanPanelWarning.Name = "artanPanelWarning";
+            this.artanPanelWarning.Size = new System.Drawing.Size(25, 25);
+            this.artanPanelWarning.TabIndex = 20;
+            // 
+            // artanPanel4
+            // 
+            this.artanPanel4.BackColor = System.Drawing.Color.White;
+            this.artanPanel4.BorderRadius = 20;
+            this.artanPanel4.ForeColor = System.Drawing.Color.Black;
+            this.artanPanel4.GradientAngle = 90F;
+            this.artanPanel4.GradientBottonColor = System.Drawing.Color.CadetBlue;
+            this.artanPanel4.GradientTopColor = System.Drawing.Color.DodgerBlue;
+            this.artanPanel4.Location = new System.Drawing.Point(-206, 40);
+            this.artanPanel4.Name = "artanPanel4";
+            this.artanPanel4.Size = new System.Drawing.Size(20, 20);
+            this.artanPanel4.TabIndex = 3;
+            // 
+            // labelErrorDigital
+            // 
+            this.labelErrorDigital.AutoSize = true;
+            this.labelErrorDigital.Location = new System.Drawing.Point(14, 149);
+            this.labelErrorDigital.Name = "labelErrorDigital";
+            this.labelErrorDigital.Size = new System.Drawing.Size(48, 20);
+            this.labelErrorDigital.TabIndex = 2;
+            this.labelErrorDigital.Text = "Error:";
+            // 
+            // labelAlarmDigital
+            // 
+            this.labelAlarmDigital.AutoSize = true;
+            this.labelAlarmDigital.Location = new System.Drawing.Point(14, 102);
+            this.labelAlarmDigital.Name = "labelAlarmDigital";
+            this.labelAlarmDigital.Size = new System.Drawing.Size(54, 20);
+            this.labelAlarmDigital.TabIndex = 1;
+            this.labelAlarmDigital.Text = "Alarm:";
+            // 
+            // labelWarningDigital
+            // 
+            this.labelWarningDigital.AutoSize = true;
+            this.labelWarningDigital.Location = new System.Drawing.Point(14, 50);
+            this.labelWarningDigital.Name = "labelWarningDigital";
+            this.labelWarningDigital.Size = new System.Drawing.Size(72, 20);
+            this.labelWarningDigital.TabIndex = 0;
+            this.labelWarningDigital.Text = "Warning:";
+            // 
+            // label13
+            // 
+            this.label13.AutoSize = true;
+            this.label13.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label13.Location = new System.Drawing.Point(43, 262);
+            this.label13.Name = "label13";
+            this.label13.Size = new System.Drawing.Size(139, 25);
+            this.label13.TabIndex = 18;
+            this.label13.Text = "Digital Outputs";
+            // 
+            // labelConnect
+            // 
+            this.labelConnect.AutoSize = true;
+            this.labelConnect.Location = new System.Drawing.Point(87, 538);
+            this.labelConnect.Name = "labelConnect";
+            this.labelConnect.Size = new System.Drawing.Size(116, 20);
+            this.labelConnect.TabIndex = 9;
+            this.labelConnect.Text = "Desconnecting";
+            // 
+            // label12
+            // 
+            this.label12.AutoSize = true;
+            this.label12.Location = new System.Drawing.Point(21, 538);
+            this.label12.Name = "label12";
+            this.label12.Size = new System.Drawing.Size(60, 20);
+            this.label12.TabIndex = 8;
+            this.label12.Text = "Status:";
+            // 
+            // timerDigitalOut
+            // 
+            this.timerDigitalOut.Interval = 1000;
+            // 
+            // ModbusRtu
+            // 
+            this.ModbusRtu.PortName = "COM9";
             // 
             // Form1
             // 
@@ -1330,14 +1738,26 @@ namespace ShaftpowerTest
             this.groupBox5.PerformLayout();
             this.tabPageTCFI.ResumeLayout(false);
             this.tabPageTCFI.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridViewTcfiList)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.zoomTrackBarControl3.Properties)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.zoomTrackBarControl3)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.zoomTrackBarControl2.Properties)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.zoomTrackBarControl2)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.zoomTrackBarControl1.Properties)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.zoomTrackBarControl1)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridViewTcfiList)).EndInit();
             this.Modbus.ResumeLayout(false);
+            this.tabPageWago.ResumeLayout(false);
+            this.groupBoxWago.ResumeLayout(false);
+            this.groupBoxWago.PerformLayout();
+            this.groupBoxModuleEnabled.ResumeLayout(false);
+            this.groupBoxModuleEnabled.PerformLayout();
+            this.groupBoxTypeConnection.ResumeLayout(false);
+            this.groupBoxTypeConnection.PerformLayout();
+            this.groupBoxAnalogOutputs.ResumeLayout(false);
+            this.groupBoxAnalogOutputs.PerformLayout();
+            this.groupBoxDigitalOut.ResumeLayout(false);
+            this.groupBoxDigitalOut.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.bindingSource1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -1446,5 +1866,44 @@ namespace ShaftpowerTest
         private System.Windows.Forms.CheckBox checkBoxDbk;
         private System.Windows.Forms.CheckBox checkBoxRsa;
         private System.Windows.Forms.CheckBox checkBoxMwv;
+        private System.Windows.Forms.TabPage tabPageWago;
+        private System.Windows.Forms.GroupBox groupBoxWago;
+        private System.ComponentModel.BackgroundWorker backgroundWorker1;
+        private System.Windows.Forms.Label labelConnect;
+        private System.Windows.Forms.Label label12;
+        private System.Windows.Forms.Timer timerDigitalOut;
+        private System.Windows.Forms.BindingSource bindingSource1;
+        private System.Windows.Forms.GroupBox groupBoxDigitalOut;
+        private System.Windows.Forms.Label label13;
+        private System.Windows.Forms.Label labelWarningDigital;
+        private System.Windows.Forms.Label labelAlarmDigital;
+        private System.Windows.Forms.Label labelErrorDigital;
+        private ArtanComponent.ArtanPanel artanPanel1;
+        private ArtanComponent.ArtanPanel artanPanel3;
+        private ArtanComponent.ArtanPanel artanPanel2;
+        private ArtanComponent.ArtanPanel artanPanel4;
+        private ArtanComponent.ArtanPanel artanPanelError;
+        private ArtanComponent.ArtanPanel artanPanelAlarm;
+        private ArtanComponent.ArtanPanel artanPanelWarning;
+        private System.Windows.Forms.GroupBox groupBoxAnalogOutputs;
+        private System.Windows.Forms.Label labelAnalogPower;
+        private System.Windows.Forms.Label label14;
+        private System.Windows.Forms.Label labelAnalogAvg;
+        private System.Windows.Forms.Label labelAnalogTorque;
+        private System.Windows.Forms.Label labelAnalogRpm;
+        private System.Windows.Forms.Label labelPowerNumber;
+        private System.Windows.Forms.Label label15;
+        private System.Windows.Forms.Label labelAvgNumber;
+        private System.Windows.Forms.Label labelTorquNumber;
+        private System.Windows.Forms.Label labelRpmNumber;
+        private System.Windows.Forms.GroupBox groupBoxTypeConnection;
+        private System.Windows.Forms.RadioButton radioButtonWago;
+        private System.Windows.Forms.RadioButton radioButtonBeijer;
+        private System.IO.Ports.SerialPort ModbusRtu;
+        private System.Windows.Forms.Button btn_Start;
+        private System.Windows.Forms.GroupBox groupBoxModuleEnabled;
+        private System.Windows.Forms.CheckBox checkBoxDigitalModuleEnabled;
+        private System.Windows.Forms.CheckBox checkBoxAnalogModuleEnabled;
+        private System.Windows.Forms.ComboBox comboBox1;
     }
 }
